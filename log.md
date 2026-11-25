@@ -9,3 +9,4 @@ Day 7 (November 14, 2026): Finished Math Interpreter (4th problem from Problem s
 Day 8 (November 15, 2026): Reached Bandit level 20 and finished all of problems from CS50 Python Problem Set 1.
 Day 9 (November 16, 2026): Watched and submitted assignment from CS50 Cybersecurity Lecture 2 - Securing Systems, reached bandit level 21 ( To be updated )
 Day 10 & 11 (November 18, 19): Watched and submitted assignment from CS50 Cybersecurity Lecture 3 - Securing Software, tried solving some CyLab problems. 
+Day 12, 13, 14 (November 23,24,25): Watched and submitted assignment from CS50 Cybersecurity Lecture 4; Started CS50 SQL and finished Problem Set 0.
