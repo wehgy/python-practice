@@ -10,4 +10,4 @@ Day 8 (November 15, 2026): Reached Bandit level 20 and finished all of problems 
 Day 9 (November 16, 2026): Watched and submitted assignment from CS50 Cybersecurity Lecture 2 - Securing Systems, reached bandit level 21 ( To be updated )
 Day 10 & 11 (November 18, 19): Watched and submitted assignment from CS50 Cybersecurity Lecture 3 - Securing Software, tried solving some CyLab problems. 
 Day 12, 13, 14 (November 23,24,25): Watched and submitted assignment from CS50 Cybersecurity Lecture 4; Started CS50 SQL and finished Problem Set 0.
-Day 15,16 (November 26,27): Finished CS50X Lecture 1, watched many videos about cybersecurity related stuff: http, etc; reached Bandit level 23.
+Day 15,16 (November 26,27): Finished CS50X Lecture 1, watched many videos about cybersecurity related stuff: http, etc; reached Bandit level 24.
