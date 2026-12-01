@@ -12,3 +12,4 @@ Day 10 & 11 (November 18, 19): Watched and submitted assignment from CS50 Cybers
 Day 12, 13, 14 (November 23,24,25): Watched and submitted assignment from CS50 Cybersecurity Lecture 4; Started CS50 SQL and finished Problem Set 0.
 Day 15,16 (November 26,27): Finished CS50X Lecture 1, watched many videos about cybersecurity related stuff: http, etc; reached Bandit level 24.
 Day 17,18 (November 28,29): Refreshed memory about python, wrote some code that I uploaded to another branch + reached Bandit level 27.
+Day 19,20 (November 30, December 1): Experimented a ton with local AI models (Qwen, Flux Klein, Gemma4) and started 'Machine Learning Specialization' course on Coursera.
